@@ -9,6 +9,7 @@ includes an explanation, time and space complexity, and tests.
 | Day | Date | Problem | Topic | Solution |
 | --- | ---- | ------- | ----- | -------- |
 | 1 | 2026-12-29 | Contains Duplicate (LeetCode 217) | Arrays & Hashing | [arrays/contains_duplicate.py](arrays/contains_duplicate.py) |
+| 2 | 2026-12-30 | Valid Anagram (LeetCode 242) | Arrays & Hashing | [arrays/valid_anagram.py](arrays/valid_anagram.py) |
 
 ## Running the tests
 
