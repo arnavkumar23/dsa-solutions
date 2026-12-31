@@ -10,6 +10,7 @@ includes an explanation, time and space complexity, and tests.
 | --- | ---- | ------- | ----- | -------- |
 | 1 | 2026-12-29 | Contains Duplicate (LeetCode 217) | Arrays & Hashing | [arrays/contains_duplicate.py](arrays/contains_duplicate.py) |
 | 2 | 2026-12-30 | Valid Anagram (LeetCode 242) | Arrays & Hashing | [arrays/valid_anagram.py](arrays/valid_anagram.py) |
+| 3 | 2026-12-31 | Two Sum (LeetCode 1) | Arrays & Hashing | [arrays/two_sum.py](arrays/two_sum.py) |
 
 ## Running the tests
 
